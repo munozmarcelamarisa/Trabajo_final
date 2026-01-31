@@ -1,0 +1,367 @@
+/*import-fuentes*/
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Peta:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Estilos universales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body: Fondo Negro */
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: black; /* Mantenemos el fondo negro */
+    color: #333;
+}
+
+
+/*header*/
+.header {
+    width: 100%;
+    min-height: 70px;
+    padding:10px 20px;
+    border: 2px solid #e0e0e0;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/*carouse*/
+.carousel-inner img {
+    height: 75%; 
+    object-fit: contain;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+
+
+/*Estilos al footer*/
+.footer {
+    border: 2px solid #e0e0e0;
+    padding: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+/* Ajuste de las imagenes */
+.imag, .foto-1, .foto-2 {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 5px;
+    object-fit: contain;
+}
+
+
+/* color a las secciones*/
+.header, 
+.navbar, 
+.aside_izquierdo, 
+.aside_derecho, 
+.footer {
+    background-color: rgb(168, 245, 222) !important;
+}
+
+/* Efecto Hover (al pasar el mouse) */
+.navbar :hover {
+    color: #007bff;           
+    padding-left: 20px;        
+}
+
+
+/*Estilo al h3*/
+.desc{
+    text-align:center;
+    color: #fff;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/*Ajustes a las cards*/
+.card-g {
+    
+    margin:10px;
+    border:3px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    color:#f9f9f9;
+}
+
+
+/*Estilo al párrafo del index*/
+.parrafo {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+
+/*Estilos al párrafo de la página suscribete y quiénes somos*/
+.parrafo-s {
+    text-align: center;
+    color:#fff;
+    line-height: 1.8;
+
+
+}
+
+/*Estilo al h2*/
+.subtitle-s{
+     text-align: center;
+    color:#fff;
+    font-size: 1.8;
+
+}
+
+/*Estilos a las imágenes de la página quiénes somos*/
+.imagen {
+    width: 70%;
+    height: 500px;
+    margin:auto;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    flex-wrap: wrap;         
+    gap: 20px;               
+    padding: 20px;
+    border: 5px solid #81a0a0;
+    border-radius: 20px;
+
+
+}
+
+/* Ajustes al contenedor principal del formulario */
+.form-content {
+    max-width: 500px;
+    margin: 40px auto; 
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #eee;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Estilo para las etiquetas (labels) */
+.form-content label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+/* Estilo para los campos de texto, email, tel y textarea */
+.form-content input[type="text"],
+.form-content input[type="email"],
+.form-content input[type="tel"],
+.form-content textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1.5px solid #ddd;
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+    outline: none;
+}
+
+
+/* Estilo para el grupo de radio buttons */
+.radio-group {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.radio-group label {
+    font-weight: normal;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 0; 
+}
+
+/* Estilo para el área de comentarios */
+.form-content textarea {
+    height: 100px;
+    resize: none; 
+}
+
+/* Botón de envío */
+.btn-submit {
+    background-color: #1999; 
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: rgb(168, 245, 222) ; 
+    transform: translateY(-2px);
+}
+
+
+
+/*EStilos y ajustes a los asides*/
+.aside_izquierdo, .aside_derecho {
+    flex: 0 0 20%; 
+    padding: 30px;
+    border: 20px;
+    border-radius: 5px;
+}
+
+.container{
+    display:flex;
+    gap:20px;
+    padding: 20px;
+}
+
+.aside {
+    width: 20%;
+    border:2px solid #0007;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.aside_izquierdo {
+    float: none; 
+    margin: 0 auto;
+}
+
+
+/* Quitar subrayado y dar color a los enlaces */
+.aside__links li a {
+    text-decoration: none; 
+    color: #555;          
+    display: block;        
+    border-radius: 15px;   
+    font-weight: 500;
+}
+
+
+/* Efecto Hover (al pasar el mouse) */
+.aside__links li a:hover {
+    color: #007bff;           
+    padding-left: 20px;        
+}
+
+/* Espaciado entre items de la lista */
+.aside__links li {
+    margin-bottom: 5px;
+}
+
+
+/*Estilos al h1*/
+.title {
+  font-family: "Playfair Display", serif;
+    align-items: center;
+    font-weight: 300;
+    letter-spacing: 2px;
+
+}
+
+/*Estilos al h2*/
+.subtitle {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 100;
+    text-align: center;
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+
+/*Ajustes a las cards*/
+.card {
+    text-align: center;
+    width: 300px;
+    margin: auto; 
+    margin-top: 50px;
+    margin-right: 20px;
+    padding: 20px 10px;
+    box-shadow: 0 0 35px #0007;
+    border-radius: 10px;
+
+}
+
+
+/*Ajustes al botones,links*/
+a {
+    text-decoration: none;
+}
+
+     .btn-submit {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #2ecc71; /* Un verde sólido */
+    color: white;
+    text-decoration: none;
+    border:3px solid #81a0a0;
+    border-radius: 8px;
+    font-weight: 600;
+    font-family: sans-serif;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+ /*Ajustes al "a"*/
+a {
+    text-decoration: none;
+    color: #0007;
+    border-bottom: 2px solid #81a0a0;
+    border-radius: 8px;
+    font-weight: 600;
+    font-family: sans-serif;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+a:hover {
+    color: #007bff;           
+    padding-left: 20px;        
+}
+
+
+
+.contenedor-enlaces{
+    display: flex;             
+    flex-direction:row;   
+    align-items:end;   
+    gap: 15px;                 
+}
+
+.link {
+    text-decoration: none;
+    display: inline-block;
+    padding: 6px 10px;
+    background-color:rgb(168, 245, 222);
+    color: #0007;
+    border: 3px solid #81a0a0;
+    border-radius: 8px;
+    font-weight: 600;
+    font-family: sans-serif;
+    letter-spacing: 1px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
